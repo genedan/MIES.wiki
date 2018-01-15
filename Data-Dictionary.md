@@ -4,13 +4,17 @@ MIES uses a PostgreSQL database as a data store.
 
 Adjuster
 
+Adjuster_Limit
+
 Catastrophe
 
 Claim
 
-Claim Payment
+Claim_Payment
 
 Claimant
 
 Policy
+
+Underwriter
 
