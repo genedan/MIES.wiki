@@ -8,7 +8,7 @@ Adjuster_Limit
 
 Catastrophe
 
-Claim
+[Claim](https://github.com/genedan/MIES/wiki/Claim)
 
 Claim_Payment
 
