@@ -12,7 +12,7 @@ Catastrophe
 
 Claim_Payment
 
-Claimant
+[Claimant](https://github.com/genedan/MIES/wiki/Claimant)
 
 Policy
 
