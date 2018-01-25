@@ -6,7 +6,7 @@ Adjuster
 
 Adjuster_Limit
 
-Catastrophe
+[Catastrophe](https://github.com/genedan/MIES/wiki/Catastrophe)
 
 [Claim](https://github.com/genedan/MIES/wiki/Claim)
 
