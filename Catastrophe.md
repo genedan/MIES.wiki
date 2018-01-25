@@ -1,0 +1,1 @@
+Contains information on natural disasters that impact a large number of insureds (earthquake, hurricane, flood, etc.).
