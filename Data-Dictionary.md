@@ -10,7 +10,7 @@ Adjuster_Limit
 
 [Claim](https://github.com/genedan/MIES/wiki/Claim)
 
-Claim_Payment
+[Claim_Payment](https://github.com/genedan/MIES/wiki/Claim_Payment)
 
 [Claimant](https://github.com/genedan/MIES/wiki/Claimant)
 
