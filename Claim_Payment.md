@@ -1,0 +1,1 @@
+Contains the claim payment transaction info. The transactions here should add up to the paid losses for a claim.
