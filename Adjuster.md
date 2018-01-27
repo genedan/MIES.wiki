@@ -1,0 +1,1 @@
+Contains information about the claim adjusters. A claim adjuster is a person who is responsible for determining the severity of an assigned claim, and interacts with the policyholder by connecting them with third parties who provide restoration services.
