@@ -4,7 +4,7 @@ MIES uses a PostgreSQL database as a data store.
 
 [Adjuster](https://github.com/genedan/MIES/wiki/Adjuster)
 
-Adjuster_Limit
+[Adjuster_Limit](https://github.com/genedan/MIES/wiki/Adjuster_Limit)_Limit
 
 [Catastrophe](https://github.com/genedan/MIES/wiki/Catastrophe)
 
