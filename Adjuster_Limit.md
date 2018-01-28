@@ -1,0 +1,1 @@
+An adjuster has a level limit to how much they can assess a claim for, based on expertise and experience. More experienced adjusters can adjust for larger claims.
