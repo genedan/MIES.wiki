@@ -14,7 +14,7 @@ MIES uses a PostgreSQL database as a data store.
 
 [Claimant](https://github.com/genedan/MIES/wiki/Claimant)
 
-Policy
+[Policy](https://github.com/genedan/MIES/wiki/Policy)
 
 Underwriter
 
