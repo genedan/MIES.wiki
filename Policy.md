@@ -1,0 +1,1 @@
+Contains information on the insurance policy. A policy is a contract between the insured and insurance company. The insurance company indemnifies the insured in the event of a loss.
