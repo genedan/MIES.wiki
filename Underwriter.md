@@ -1,0 +1,1 @@
+An underwriter is the employee responsible for quoting and binding the policy.
